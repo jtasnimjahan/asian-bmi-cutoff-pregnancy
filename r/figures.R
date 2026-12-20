@@ -101,8 +101,8 @@ bx$text <- c(
   paste0("Analytic sample\nN = ", cn("analytic"), " birth records"),
   paste0("Excluded: mother not a US resident\nn = ", cn("excl_foreign")),
   paste0("Excluded: plural births\nn = ", cn("excl_plural")),
-  paste0("Excluded: missing or implausible BMI\n(outside 13.0–69.9 kg/m²)  n = ", cn("excl_bmi")),
-  paste0("Excluded: missing maternal age, race/\nethnicity or nativity  n = ", cn("excl_other")),
+  paste0("Excluded: missing BMI\nn = ", cn("excl_bmi")),
+  paste0("Excluded: unknown Hispanic origin\nor nativity  n = ", cn("excl_other")),
   paste0("Non-Hispanic, single race\nn = ", cn("asian")),
   paste0("All other race/ethnicity groups\nn = ", cn("nonasian")),
   paste0("Sensitivity comparator: births to\nnon-Hispanic White mothers\nn = ", cn("white")))

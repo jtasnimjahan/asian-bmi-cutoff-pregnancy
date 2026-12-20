@@ -5,7 +5,7 @@
 ***           mothers? Risk and classification performance for maternal and
 ***           perinatal outcomes in a US population-based cross-sectional
 ***           study, 2016-2023 (NVSS natality public-use files)
-*** Purpose : Scenario-based sensitivity analysis for missing or implausible
+*** Purpose : Scenario-based sensitivity analysis for missing
 ***           BMI: excluded records reassigned to <23, 23-<25 or 25-<30
 ***           under seven scenarios (uniform, differential by population,
 ***           differential by outcome status). Pre-specified material change:
@@ -77,7 +77,7 @@ quit;
 
 
 /*==========================================================================
-  Part A2. Records excluded only for missing or implausible BMI
+  Part A2. Records excluded only for missing BMI
 ==========================================================================*/
 data aris_lms;
   input sex $ ga L M S;

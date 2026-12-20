@@ -87,7 +87,7 @@ data mbs;
 run;
 
 title "Part 1. Records with missing vs valid BMI (%), by population";
-title2 "missbmi = 1: excluded for missing/implausible BMI";
+title2 "missbmi = 1: excluded for missing BMI";
 proc print data=mbs noobs;
   format records comma12. age_lt25--ptb 6.2;
 run;
