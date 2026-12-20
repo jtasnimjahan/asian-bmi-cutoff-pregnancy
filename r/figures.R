@@ -97,7 +97,7 @@ bx$text <- c(
   paste0("Birth records, United States, 2016–2023\n(NVSS natality files)  N = ", cn("all_records")),
   paste0("Births to US residents\nN = ", cn("residents")),
   paste0("Singleton births\nN = ", cn("singletons")),
-  paste0("Valid prepregnancy BMI\nN = ", cn("valid_bmi")),
+  paste0("Known prepregnancy BMI\nN = ", cn("valid_bmi")),
   paste0("Analytic sample\nN = ", cn("analytic"), " birth records"),
   paste0("Excluded: mother not a US resident\nn = ", cn("excl_foreign")),
   paste0("Excluded: plural births\nn = ", cn("excl_plural")),
@@ -105,7 +105,7 @@ bx$text <- c(
   paste0("Excluded: unknown Hispanic origin\nor nativity  n = ", cn("excl_other")),
   paste0("Non-Hispanic, single race\nn = ", cn("asian")),
   paste0("All other race/ethnicity groups\nn = ", cn("nonasian")),
-  paste0("Sensitivity comparator: births to\nnon-Hispanic White mothers\nn = ", cn("white")))
+  paste0("Secondary comparator: births to\nnon-Hispanic White mothers\nn = ", cn("white")))
 bx$left <- c(rep(FALSE, 5), rep(TRUE, 4), rep(FALSE, 3))
 bx$ty   <- bx$y + bx$h / 2 - c(rep(0, 9), 0.12, 0.12, 0)
 heads <- data.frame(x = c(0.4 + 1.5, 4.6 + 1.8), y = 1.25 + 0.95 - 0.2,

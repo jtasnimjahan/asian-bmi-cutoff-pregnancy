@@ -371,7 +371,7 @@ data fig.fig1_flow;
   item = 'excl_plural';     label = 'Excluded: plural births';                 n = &n_res - &n_single;      output;
   item = 'singletons';      label = 'Singleton births';                        n = &n_single;   output;
   item = 'excl_bmi';        label = 'Excluded: missing BMI';    n = &n_single - &n_bmi;      output;
-  item = 'valid_bmi';       label = 'Valid prepregnancy BMI';                  n = &n_bmi;      output;
+  item = 'valid_bmi';       label = 'Known prepregnancy BMI';                  n = &n_bmi;      output;
   item = 'excl_other';      label = 'Excluded: unknown Hispanic origin or nativity'; n = &n_bmi - &n_analytic; output;
   item = 'analytic';        label = 'Analytic sample';                         n = &n_analytic; output;
   item = 'asian';           label = 'Asian mothers (non-Hispanic, single race)'; n = &n_asian;   output;
