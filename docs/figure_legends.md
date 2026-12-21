@@ -1,15 +1,15 @@
 # Figure legends
 
-The figure files contain no explanatory text. These legends go in the manuscript. Wording will be finalised in the manuscript revision.
+The figure files contain no explanatory text. These legends are those of the manuscript.
 
-**Figure 1. Flow of birth records, US natality data, 2016–2023.**
-NVSS, National Vital Statistics System. The unit of analysis is the birth record; repeated births to the same mother cannot be linked. Each outcome has its own denominator, which excludes records with the outcome not reported and, in addition: for gestational diabetes, prepregnancy diabetes present or not reported; for new-onset hypertensive disorder, chronic hypertension present or not reported; for primary cesarean, a prior or unknown previous cesarean; for small and large for gestational age, gestation outside 22–42 weeks or birthweight implausible for gestation (|z| > 5). Counts by outcome are in eTable [denominators].
+**Figure 1. Selection of the study population.**
+Flow of US natality records, 2016–2023, to the analytic sample of births to US residents. The unit of analysis is the birth record. Outcome-specific denominators are in eTable 1.
 
-**Figure 2. Unadjusted risk of each outcome across prepregnancy BMI, births to Asian and non-Asian mothers.**
-Lines: restricted cubic spline estimates (5 knots); shading: pointwise 95% CI; dots: observed risk in 1 kg/m² BMI bins. Curves are drawn within each group's 1st to 99th BMI percentile. Vertical lines mark BMI 23 and 25. Open circle and dotted line: the Asian BMI at which the modelled Asian risk equals the modelled non-Asian risk at BMI 25 (comparator BMI 25 only; matches to the non-Asian risk at BMI 30 are reported in Table [2]). Matches were sought only within the common supported BMI range (17.3 to 38.4 kg/m²). "No match at BMI 25: Asian risk higher throughout" means the Asian curve stayed above the non-Asian risk at BMI 25 across that range; the dotted arrow ends at its lower limit.
+**Figure 2. Unadjusted risk of each outcome by prepregnancy BMI among Asian and non-Asian mothers.**
+Lines show risk modeled with a 5-knot restricted cubic spline of BMI in each population, with pointwise 95% CIs (shading); points show observed risk in 1 kg/m² bins. Curves span each group's 1st to 99th BMI percentile. Grey vertical lines mark BMI 23 and 25. The open circle marks the Asian BMI at which Asian risk equals the non-Asian risk at BMI 25, searched within 17.3–38.4 kg/m²; matches to BMI 30 are in Table 2. "No match" means Asian risk stayed above the non-Asian risk at BMI 25 throughout that range. Dotted lines run from the non-Asian risk at BMI 25 to the matched Asian BMI, or toward lower BMI where there was no match.
 
-**Figure 3. Sensitivity and share of records flagged at BMI cut-offs of 23 and 25, by population.**
-Each arrow runs from the BMI ≥25 cut-off (open circle) to ≥23 (filled circle); White mothers are shown with dashed arrows. The grey diagonal marks sensitivity equal to the share flagged, that is, no discrimination. Small for gestational age is not shown because its risk falls with BMI.
+**Figure 3. Sensitivity against the share of records flagged at BMI cut-offs of 25 and 23.**
+Arrows run from the cut-off of 25 (open circle) to 23 (filled circle) for Asian, non-Asian and non-Hispanic White (dashed) mothers. The grey diagonal is the line of random flagging (sensitivity equals share flagged). Small for gestational age is not shown because its risk falls as BMI rises.
 
 **eFigure 1. Share of records flagged and sensitivity for gestational diabetes and new-onset hypertensive disorder at BMI cut-offs of 23 and 25, by Asian subgroup.**
 Filled circle, BMI ≥23; open circle, BMI ≥25. Share flagged is among records at risk of gestational diabetes. Dashed vertical lines mark the corresponding value for non-Asian mothers at BMI ≥25. Subgroups are non-Hispanic single-race Asian mothers; values at BMI ≥23 are in eTable 6. BMI, body mass index.

@@ -1,8 +1,9 @@
 ## figures.R
 ##
-## Project : Does a BMI cut-off of 23 kg/m2 identify higher-risk Asian mothers?
-##           Risk and classification performance for maternal and perinatal
-##           outcomes in a US population-based cross-sectional study, 2016-2023
+## Project : Does a prepregnancy body mass index cut-off of 23 kg/m2 identify
+##           Asian mothers at higher risk of adverse pregnancy and birth
+##           outcomes? A cross-sectional study of absolute risk and
+##           classification performance in US births, 2016-2023
 ## Purpose : Figure 1  flow of birth records (counts checked for reconciliation)
 ##           Figure 2  risk across BMI, Asian vs non-Asian, with the
 ##                     risk-matched BMI marked
@@ -15,8 +16,8 @@
 ##             risk_matched_bmi.csv                03_risk_matched_bmi.sas
 ##             classification.csv                  04_classification_auc.sas
 ##             asian_subgroups.csv                 05_adjusted_and_subgroups.sas
-## Output  : .tiff (600 dpi) and .png
-## Software: R 4.x, ggplot2
+## Output  : .tiff (1000 dpi), .pdf (vector) and .png
+## Software: R 4.6.2, ggplot2
 
 library(ggplot2)
 
@@ -26,9 +27,13 @@ out_dir <- "path/to/your/output"
 ## Set to TRUE to add White mothers to Figure 2 (sensitivity version)
 show_white <- FALSE
 
+## TIFF at 1000 dpi (line art); PDF as vector with embedded fonts;
+## PNG for quick viewing
 save_fig <- function(p, name, w, h) {
   ggsave(file.path(out_dir, paste0(name, ".tiff")), p, width = w, height = h,
-         units = "in", dpi = 600, compression = "lzw", bg = "white")
+         units = "in", dpi = 1000, compression = "lzw", bg = "white")
+  ggsave(file.path(out_dir, paste0(name, ".pdf")), p, width = w, height = h,
+         units = "in", device = cairo_pdf, bg = "white")
   ggsave(file.path(out_dir, paste0(name, ".png")), p, width = w, height = h,
          units = "in", dpi = 300, bg = "white")
 }

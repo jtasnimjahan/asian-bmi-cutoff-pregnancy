@@ -1,8 +1,8 @@
-# Does a BMI cut-off of 23 kg/m² identify higher-risk Asian mothers? Risk and classification performance for maternal and perinatal outcomes in a US population-based cross-sectional study, 2016–2023
+# Does a prepregnancy body mass index cut-off of 23 kg/m² identify Asian mothers at higher risk of adverse pregnancy and birth outcomes? A cross-sectional study of absolute risk and classification performance in US births, 2016–2023
 
 Analytic code for:
 
-> Tasnim Jahan J, Afrose S. *Does a BMI cut-off of 23 kg/m² identify higher-risk Asian mothers? Risk and classification performance for maternal and perinatal outcomes in a US population-based cross-sectional study, 2016–2023.* Manuscript submitted.
+> Tasnim Jahan J, Afrose S. *Does a prepregnancy body mass index cut-off of 23 kg/m² identify Asian mothers at higher risk of adverse pregnancy and birth outcomes? A cross-sectional study of absolute risk and classification performance in US births, 2016–2023.* Manuscript submitted.
 
 The study uses US birth records to compare Asian and non-Asian mothers at identical prepregnancy BMI categories. It estimates absolute risks of gestational diabetes, hypertensive disorders of pregnancy, primary cesarean delivery, preterm birth, and small and large for gestational age; the BMI at which Asian risk matches the comparator's risk at BMI 25 and 30; and the classification performance of BMI cut-offs of 23 and 25 kg/m².
 
@@ -23,7 +23,7 @@ Download the eight files, then set the four folders at the top of `sas/00_run_al
 ## Software
 
 - SAS 9.4 with SAS/STAT and SAS/IML (data preparation and all analyses)
-- R 4.x with ggplot2 (all figures)
+- R 4.6.2 with ggplot2 (all figures)
 
 ## Run order
 
@@ -55,13 +55,13 @@ Scripts 02–13 read `ana.analytic_sga` (US residents), which `01` creates; `10`
 | `adjusted_risks*.csv`, `interaction_tests*.csv` | `05` | eTable 7 |
 | `missing_bmi_included_excluded.csv`, `missing_bmi_by_year.csv` | `05` | eTable 2B |
 | `asian_subgroups.csv` | `05` | eTable 6, eFigure 1 |
-| `alternative_asian_definition.csv` | `05` | eTable 8E |
+| `alternative_asian_definition.csv` | `05` | eTable 8C |
 | `missing_bmi_scenarios.csv` | `06` | eTable 2C |
 | `covariate_missingness.csv`, `marital_not_reported_by_year.csv` | `06` | eTable 2A |
 | `fig2_curves.csv`, `fig2_observed.csv`, `table1.csv`, `fig1_flow.csv` | `07` | Figures 1 and 2, Table 1 |
-| `htn_sensitivity_contrasts.csv`, `htn_sensitivity_classification.csv` | `08` | eTable 8D |
+| `htn_sensitivity_contrasts.csv`, `htn_sensitivity_classification.csv` | `08` | eTable 8B |
 | `gdm_cutoff_grid.csv`, `gdm_matched_cutoffs.csv` | `09` | eTable 5B |
-| `sens_contrasts.csv`, `sens_classification.csv`, `risk_matched_bmi_allbirths.csv`, `risk_matched_bmi_noasiancomp.csv` | `10` | eTable 8A–C |
+| `sens_contrasts.csv`, `sens_classification.csv`, `risk_matched_bmi_allbirths.csv`, `risk_matched_bmi_noasiancomp.csv` | `10` | eTable 8A |
 | `spline_robustness.csv`, `spline_stability.csv` | `11` | eTable 4A |
 | `validation_auc_calibration.csv`, `validation_calibration_deciles.csv`, `validation_gdm_cutoffs.csv`, `validation_fixed_cutoffs.csv` | `12` | eTable 4B–C |
 | `outcome_denominators.csv`, `eclampsia_reporting.csv` | `13` | eTable 1 |
@@ -77,7 +77,7 @@ Field positions and codes are documented in `docs/nvss_coding_verification.md`. 
 - **Risk-matched BMI:** restricted cubic splines (5 knots at the 5th, 27.5th, 50th, 72.5th and 95th percentiles, computed from the data) fitted separately by population; every intersection with the comparator's risk at BMI 25 and 30 is reported, searched within the BMI range supported by both populations (larger 1st to smaller 99th percentile); 95% CIs from 2,000 joint draws of both models' coefficients, with the share of draws with no or multiple intersections.
 - **Classification performance:** CIs from 2,000 multinomial bootstrap draws of the cell counts (paired for within-Asian comparisons); AUC of the spline model with DeLong CIs computed on grouped data.
 - **Secondary adjusted analysis:** logistic models with a population × BMI category interaction, marginally standardized to the covariate distribution of Asian mothers, delta-method CIs.
-- **Missing data:** scenario-based reassignment of records with missing BMI (pre-specified thresholds for a material change); marital status, not reported by some jurisdictions from 2017, kept as a "not reported" category, with a model omitting it.
+- **Missing data:** scenario-based reassignment of records with missing BMI (thresholds for a material change); marital status, not reported by some jurisdictions from 2017, kept as a "not reported" category, with a model omitting it.
 - **Hypertensive disorders:** eclampsia was not reported for residents of some states before 2022 (South Carolina and Tennessee 2016–2019, South Carolina 2020–2021), so the analyses were repeated for 2022–2023, in reporting areas only, for gestational hypertension only, and with chronic hypertension kept in the denominator.
 - **Robustness and validation:** knots (3–6), grid (0.01) and 10,000 draws for the risk-matched BMI; random and temporal development and validation of the spline models, with thresholds chosen in development only.
 - **Matched cut-offs for gestational diabetes:** Asian cut-offs from 18.0 to 26.0 (0.1 steps) closest to the non-Asian cut-off of 25 in sensitivity or in share flagged, with 2,000 multinomial bootstrap draws.

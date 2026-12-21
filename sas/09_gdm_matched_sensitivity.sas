@@ -1,10 +1,11 @@
 /******************************************************************************
 *** 09_gdm_matched_sensitivity.sas
 ***
-*** Project : Does a BMI cut-off of 23 kg/m2 identify higher-risk Asian
-***           mothers? Risk and classification performance for maternal and
-***           perinatal outcomes in a US population-based cross-sectional
-***           study, 2016-2023 (NVSS natality public-use files)
+*** Project : Does a prepregnancy body mass index cut-off of 23 kg/m2
+***           identify Asian mothers at higher risk of adverse pregnancy and
+***           birth outcomes? A cross-sectional study of absolute risk and
+***           classification performance in US births, 2016-2023
+***           (NVSS natality public-use files)
 *** Purpose : Gestational diabetes only. Classification performance of every
 ***           Asian BMI cut-off from 18.0 to 26.0 (step 0.1), compared with
 ***           the non-Asian cut-off of 25. Finds

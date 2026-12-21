@@ -1,8 +1,11 @@
 /******************************************************************************
 *** 13_outcome_denominators.sas
 ***
-*** Project : Does a BMI cut-off of 23 kg/m2 identify higher-risk Asian
-***           mothers? (NVSS natality public-use files, 2016-2023)
+*** Project : Does a prepregnancy body mass index cut-off of 23 kg/m2
+***           identify Asian mothers at higher risk of adverse pregnancy and
+***           birth outcomes? A cross-sectional study of absolute risk and
+***           classification performance in US births, 2016-2023
+***           (NVSS natality public-use files)
 *** Purpose : Reporting only (no new analysis). For each outcome and
 ***           population, counts of birth records that are at risk (event /
 ***           no event), not eligible, of unknown eligibility, with the

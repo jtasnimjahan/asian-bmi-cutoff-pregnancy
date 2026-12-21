@@ -1,10 +1,11 @@
 /******************************************************************************
 *** 08_htn_sensitivity.sas
 ***
-*** Project : Does a BMI cut-off of 23 kg/m2 identify higher-risk Asian
-***           mothers? Risk and classification performance for maternal and
-***           perinatal outcomes in a US population-based cross-sectional
-***           study, 2016-2023 (NVSS natality public-use files)
+*** Project : Does a prepregnancy body mass index cut-off of 23 kg/m2
+***           identify Asian mothers at higher risk of adverse pregnancy and
+***           birth outcomes? A cross-sectional study of absolute risk and
+***           classification performance in US births, 2016-2023
+***           (NVSS natality public-use files)
 ***
 *** Purpose : Sensitivity analysis for hypertensive disorders. Eclampsia was
 ***           not reported for residents of all states before 2022: per the
