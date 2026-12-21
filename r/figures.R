@@ -292,8 +292,9 @@ sg_levels <- c("Asian Indian", "Filipino", "Other Asian", "Korean",
                "Vietnamese", "Japanese", "Chinese", "All Asian")
 
 ## Subgroup results (05_adjusted_and_subgroups.sas, Part 4). Share flagged is
-## taken from the hypertensive-disorder rows (records with a valid HTN value),
-## as are the non-Asian reference lines.
+## taken from the gestational diabetes rows (records at risk of gestational
+## diabetes), as in eTable 6; each reference line is the non-Asian value at
+## >=25 for the same records.
 sgr <- read.csv(file.path(out_dir, "asian_subgroups.csv"))
 names(sgr) <- tolower(names(sgr))
 sgr$grp <- trimws(sgr$grp); sgr$outcome <- trimws(sgr$outcome)
@@ -306,16 +307,16 @@ sg <- data.frame(
   group   = rep(sg_levels, times = 3),
   measure = rep(c("Records flagged (%)", "Sensitivity, gestational diabetes (%)",
                   "Sensitivity, hypertensive disorder (%)"), each = 8),
-  v23 = c(pick("htn_disorder", "flag23"), pick("gdm", "sens23"),
+  v23 = c(pick("gdm", "flag23"), pick("gdm", "sens23"),
           pick("htn_disorder", "sens23")),
-  v25 = c(pick("htn_disorder", "flag25"), pick("gdm", "sens25"),
+  v25 = c(pick("gdm", "flag25"), pick("gdm", "sens25"),
           pick("htn_disorder", "sens25"))
 )
 stopifnot(!anyNA(sg$v23), !anyNA(sg$v25))
 sg$group <- factor(sg$group, levels = rev(sg_levels))
 non <- function(o, v) subset(sgr, outcome == o & grp == "NonAsian")[[v]]
 ref25 <- data.frame(measure = unique(sg$measure),   # non-Asian at >=25
-                    ref = c(non("htn_disorder", "flag25"), non("gdm", "sens25"),
+                    ref = c(non("gdm", "flag25"), non("gdm", "sens25"),
                             non("htn_disorder", "sens25")))
 
 sgl <- rbind(data.frame(sg[, 1:2], cut = "\u226523", value = sg$v23),
